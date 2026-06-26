@@ -1,0 +1,55 @@
+body{
+    background: linear-gradient(#753f09,#d79451);
+}
+h2 {
+    color: blue;
+    font-size: 18px;
+    text-align: center;
+}
+
+.finde {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 20px 0;
+}
+.finde th, .finde td{
+    border: 5px solid;
+    border-image: linear-gradient(#0e2561,#4145c5);
+    padding: 12px;
+    text-align: center;
+}
+.finde th{
+    background: linear-gradient(#256427,#4caf50);
+    color: rgb(238, 92, 8);
+}
+.finde tr:hover{
+    background-color: #6b9b1c;
+}
+#mi-id{
+    font-size: 20px;
+    text-align: center;
+    color: rgb(54, 12, 118);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #333;
+    color: white;
+}
+main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    background: linear-gradient(#256427,#4caf50);
+    font-size: 20px;
+    border-color: #256427;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
